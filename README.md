@@ -6,13 +6,7 @@
 
 </div>
 
-## 🙋 Обо мне
-
-- 🔭 Пишу ботов и утилиты для автоматизации на **Python**
-- 🌱 Изучаю веб-технологии и REST API
-- 💬 Можно писать на русском / english
-
-## 🛠️ Стек и инструменты
+## Стек и инструменты
 
 <div align="center">
 
@@ -24,7 +18,7 @@
 
 </div>
 
-## 📊 Статистика
+## Статистика
 
 <div align="center">
 
@@ -35,17 +29,11 @@
 
 </div>
 
-## 🐍 Активность
+## Активность
 
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/NTAR777/NTAR777/output/github-contribution-grid-snake.svg" alt="snake animation"/>
-
-</div>
-
-<div align="center">
-
-<a href="mailto:barkplaydino@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
